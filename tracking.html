@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Complaint Tracking | GovBridge</title>
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/grievance.css">
+<link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+
+<div class="gov-ribbon"></div>
+
+<header class="navbar">
+  <div class="nav-inner">
+    <a href="index.html" class="brand">
+      <span class="brand-mark"></span>
+      <span>
+        <span class="brand-text">Gov<span>Bridge</span></span>
+        <span class="brand-tagline">Connecting Citizens with Government Services</span>
+      </span>
+    </a>
+    <button class="nav-toggle" aria-label="Toggle navigation">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="dashboard.html">Dashboard</a>
+      <a href="grievance.html">Grievance</a>
+      <a href="services.html">Services</a>
+      <a href="tracking.html">Complaint Tracking</a>
+      <a href="profile.html">Profile</a>
+      <a href="login.html" id="logout-link">Logout</a>
+    </nav>
+  </div>
+</header>
+
+<main class="section">
+  <div class="container">
+    <div class="section-head">
+      <span class="eyebrow">Complaint Tracking</span>
+      <h2>Track Your Complaint</h2>
+      <p>Enter your Complaint ID below to view its live status and officer response. Try <strong>GB-2026-10567</strong> as a sample.</p>
+    </div>
+
+    <form id="tracking-search-form" class="search-bar">
+      <input type="text" id="tracking-id-input" placeholder="Enter Complaint ID, e.g. GB-2026-10567">
+      <button type="submit" class="btn btn-primary">Search</button>
+    </form>
+
+    <div class="tracking-result hidden" id="tracking-result">
+      <div class="grievance-layout mt-32">
+
+        <div class="card card-pad">
+          <div class="confirmation-row"><span>Complaint ID</span><strong id="res-id">—</strong></div>
+          <div class="confirmation-row"><span>Category</span><span id="res-category">—</span></div>
+          <div class="confirmation-row"><span>Priority</span><span id="res-priority">—</span></div>
+          <div class="confirmation-row"><span>Date Filed</span><span id="res-date">—</span></div>
+          <div class="confirmation-row"><span>Current Status</span><span id="res-status">—</span></div>
+          <p class="fs-90 text-muted mt-14" id="res-description">—</p>
+
+          <h3 class="fs-100 my-24-16">Progress Timeline</h3>
+          <div class="timeline" id="progress-timeline"></div>
+        </div>
+
+        <div class="card card-pad">
+          <h3 class="fs-100 mb-16">Officer Response</h3>
+          <div class="officer-card">
+            <div class="officer-avatar" id="officer-initial">O</div>
+            <div>
+              <strong id="officer-name">—</strong>
+              <div class="fs-82 text-muted" id="officer-designation">—</div>
+            </div>
+          </div>
+          <p class="fs-90 mt-16 text-muted" id="officer-response">—</p>
+          <div class="confirmation-row mt-16">
+            <span>Resolution Date</span>
+            <strong id="officer-resolution-date">—</strong>
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+  </div>
+</main>
+
+<footer class="footer">
+  <div class="container">
+    <div class="footer-bottom">
+      &copy; <span id="current-year"></span> GovBridge. All rights reserved. A Digital India Initiative.
+    </div>
+  </div>
+</footer>
+
+<script src="js/main.js"></script>
+<script src="js/tracking.js"></script>
+</body>
+</html>

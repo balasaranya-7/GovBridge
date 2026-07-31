@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Public Service Portal | GovBridge</title>
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/services.css">
+<link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+
+<div class="gov-ribbon"></div>
+
+<header class="navbar">
+  <div class="nav-inner">
+    <a href="index.html" class="brand">
+      <span class="brand-mark"></span>
+      <span>
+        <span class="brand-text">Gov<span>Bridge</span></span>
+        <span class="brand-tagline">Connecting Citizens with Government Services</span>
+      </span>
+    </a>
+    <button class="nav-toggle" aria-label="Toggle navigation">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="dashboard.html">Dashboard</a>
+      <a href="grievance.html">Grievance</a>
+      <a href="services.html">Services</a>
+      <a href="tracking.html">Complaint Tracking</a>
+      <a href="profile.html">Profile</a>
+      <a href="login.html" id="logout-link">Logout</a>
+    </nav>
+  </div>
+</header>
+
+<main class="section">
+  <div class="container">
+    <div class="section-head">
+      <span class="eyebrow">Public Service Portal</span>
+      <h2>Government Schemes & Applications</h2>
+      <p>Browse welfare schemes, submit applications, and manage the documents required for verification.</p>
+    </div>
+
+    <div class="tabs">
+      <button class="tab-btn active" data-tab="tab-schemes">Government Schemes</button>
+      <button class="tab-btn" data-tab="tab-applications">Online Applications</button>
+      <button class="tab-btn" data-tab="tab-notifications">Notifications</button>
+      <button class="tab-btn" data-tab="tab-documents">Document Upload</button>
+    </div>
+
+    <!-- SCHEMES -->
+    <div class="tab-panel active" id="tab-schemes">
+      <div class="grid-3">
+
+        <div class="card scheme-card">
+          <div class="scheme-image">🌾</div>
+          <div class="scheme-body">
+            <h3 class="fs-105">PM Kisan Samman Nidhi</h3>
+            <p class="card-desc">Direct income support of ₹6,000 per year to eligible farmer families across the country.</p>
+            <div class="scheme-meta">
+              <span class="scheme-tag">Eligibility: Landholding farmers</span>
+              <span class="scheme-tag">Benefit: ₹6,000/year</span>
+            </div>
+            <button class="btn btn-primary btn-sm scheme-apply" data-scheme="PM Kisan Samman Nidhi">Apply Now</button>
+          </div>
+        </div>
+
+        <div class="card scheme-card">
+          <div class="scheme-image">🏠</div>
+          <div class="scheme-body">
+            <h3 class="fs-105">Pradhan Mantri Awas Yojana</h3>
+            <p class="card-desc">Financial assistance for construction or purchase of a pucca house for eligible families.</p>
+            <div class="scheme-meta">
+              <span class="scheme-tag">Eligibility: EWS/LIG families</span>
+              <span class="scheme-tag">Benefit: Up to ₹2.67L subsidy</span>
+            </div>
+            <button class="btn btn-primary btn-sm scheme-apply" data-scheme="PMAY">Apply Now</button>
+          </div>
+        </div>
+
+        <div class="card scheme-card">
+          <div class="scheme-image">🏥</div>
+          <div class="scheme-body">
+            <h3 class="fs-105">Ayushman Bharat</h3>
+            <p class="card-desc">Health insurance cover of ₹5 lakh per family per year for secondary and tertiary care.</p>
+            <div class="scheme-meta">
+              <span class="scheme-tag">Eligibility: SECC families</span>
+              <span class="scheme-tag">Benefit: ₹5L health cover</span>
+            </div>
+            <button class="btn btn-primary btn-sm scheme-apply" data-scheme="Ayushman Bharat">Apply Now</button>
+          </div>
+        </div>
+
+        <div class="card scheme-card">
+          <div class="scheme-image">🎓</div>
+          <div class="scheme-body">
+            <h3 class="fs-105">National Scholarship Portal</h3>
+            <p class="card-desc">Merit and means-based scholarships for school and college students across India.</p>
+            <div class="scheme-meta">
+              <span class="scheme-tag">Eligibility: Students, income &lt; ₹2.5L</span>
+              <span class="scheme-tag">Benefit: Up to ₹20,000/year</span>
+            </div>
+            <button class="btn btn-primary btn-sm scheme-apply" data-scheme="National Scholarship Portal">Apply Now</button>
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+    <!-- APPLICATIONS -->
+    <div class="tab-panel" id="tab-applications">
+      <div class="card card-pad max-w-640">
+        <h3 class="fs-105 mb-20">Online Application Form</h3>
+        <form id="application-form" novalidate>
+
+          <div class="form-group">
+            <label for="app-name">Full Name</label>
+            <input type="text" id="app-name" placeholder="As per Aadhaar card">
+            <span class="field-error" id="app-name-error"></span>
+          </div>
+
+          <div class="form-row-split">
+            <div class="form-group">
+              <label for="app-aadhaar">Aadhaar Number (Dummy)</label>
+              <input type="text" id="app-aadhaar" placeholder="XXXX XXXX XXXX" maxlength="14">
+              <span class="field-error" id="app-aadhaar-error"></span>
+            </div>
+            <div class="form-group">
+              <label for="app-mobile">Mobile Number</label>
+              <input type="tel" id="app-mobile" placeholder="10-digit number" maxlength="10">
+              <span class="field-error" id="app-mobile-error"></span>
+            </div>
+          </div>
+
+          <div class="form-row-split">
+            <div class="form-group">
+              <label for="app-district">District</label>
+              <select id="app-district">
+                <option value="">Select district</option>
+                <option>Hyderabad</option>
+                <option>Rangareddy</option>
+                <option>Warangal</option>
+                <option>Karimnagar</option>
+                <option>Other</option>
+              </select>
+              <span class="field-error" id="app-district-error"></span>
+            </div>
+            <div class="form-group">
+              <label for="app-service">Service Required</label>
+              <select id="app-service">
+                <option value="">Select service</option>
+                <option>PM Kisan Samman Nidhi</option>
+                <option>PMAY</option>
+                <option>Ayushman Bharat</option>
+                <option>National Scholarship Portal</option>
+              </select>
+              <span class="field-error" id="app-service-error"></span>
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label for="app-upload">Upload Document</label>
+            <div class="file-drop file-drop-trigger" data-target="app-upload">
+              Click to upload supporting document (JPG, PNG, PDF)
+            </div>
+            <input type="file" id="app-upload" class="hidden">
+          </div>
+
+          <button type="submit" class="btn btn-primary btn-block mt-8">Submit Application</button>
+        </form>
+      </div>
+    </div>
+
+    <!-- NOTIFICATIONS -->
+    <div class="tab-panel" id="tab-notifications">
+      <div class="grid-2">
+
+        <div class="card notif-card">
+          <div class="notif-top">
+            <span class="eyebrow">Schemes</span>
+            <span class="notif-date">28 Jul 2026</span>
+          </div>
+          <h3 class="fs-100">Ayushman Bharat renewal window now open</h3>
+          <p class="card-desc">Existing beneficiaries can renew their health cards online before the deadline.</p>
+          <div class="notif-full hidden mt-8 fs-86 text-muted">
+            Renewal can be completed through the Public Service Portal by uploading updated income and family details. Beneficiaries who do not renew before 31 Aug 2026 may face a temporary suspension of benefits.
+          </div>
+          <button class="btn btn-outline btn-sm mt-16 notif-readmore">Read More</button>
+        </div>
+
+        <div class="card notif-card">
+          <div class="notif-top">
+            <span class="eyebrow">Education</span>
+            <span class="notif-date">24 Jul 2026</span>
+          </div>
+          <h3 class="fs-100">New scholarship cycle announced</h3>
+          <p class="card-desc">Applications for the 2026–27 National Scholarship cycle are now being accepted.</p>
+          <div class="notif-full hidden mt-8 fs-86 text-muted">
+            Students currently enrolled in recognised institutions can apply with their latest marksheet, income certificate, and bank details. The last date for submission is 15 Sep 2026.
+          </div>
+          <button class="btn btn-outline btn-sm mt-16 notif-readmore">Read More</button>
+        </div>
+
+        <div class="card notif-card">
+          <div class="notif-top">
+            <span class="eyebrow">Portal</span>
+            <span class="notif-date">20 Jul 2026</span>
+          </div>
+          <h3 class="fs-100">Scheduled maintenance on 2 Aug</h3>
+          <p class="card-desc">GovBridge will be briefly unavailable for scheduled maintenance.</p>
+          <div class="notif-full hidden mt-8 fs-86 text-muted">
+            The portal will be unavailable between 1:00 AM and 3:00 AM IST for a scheduled infrastructure upgrade. No action is required from citizens.
+          </div>
+          <button class="btn btn-outline btn-sm mt-16 notif-readmore">Read More</button>
+        </div>
+
+        <div class="card notif-card">
+          <div class="notif-top">
+            <span class="eyebrow">Housing</span>
+            <span class="notif-date">15 Jul 2026</span>
+          </div>
+          <h3 class="fs-100">PMAY second tranche disbursed</h3>
+          <p class="card-desc">Approved beneficiaries will receive the second installment this week.</p>
+          <div class="notif-full hidden mt-8 fs-86 text-muted">
+            Beneficiaries who completed the foundation stage of construction, as verified by the district engineer, will receive the second tranche directly into their linked bank account.
+          </div>
+          <button class="btn btn-outline btn-sm mt-16 notif-readmore">Read More</button>
+        </div>
+
+      </div>
+    </div>
+
+    <!-- DOCUMENT UPLOAD -->
+    <div class="tab-panel" id="tab-documents">
+      <div class="card card-pad">
+        <h3 class="fs-105 mb-20">Upload Your Documents</h3>
+        <div class="doc-upload-grid">
+
+          <div>
+            <label>Aadhaar Card</label>
+            <div class="file-drop file-drop-trigger" data-target="doc-aadhaar">Click to upload</div>
+            <input type="file" id="doc-aadhaar" class="doc-upload-input hidden" data-doc-type="Aadhaar Card">
+          </div>
+
+          <div>
+            <label>Income Certificate</label>
+            <div class="file-drop file-drop-trigger" data-target="doc-income">Click to upload</div>
+            <input type="file" id="doc-income" class="doc-upload-input hidden" data-doc-type="Income Certificate">
+          </div>
+
+          <div>
+            <label>Community Certificate</label>
+            <div class="file-drop file-drop-trigger" data-target="doc-community">Click to upload</div>
+            <input type="file" id="doc-community" class="doc-upload-input hidden" data-doc-type="Community Certificate">
+          </div>
+
+          <div>
+            <label>Address Proof</label>
+            <div class="file-drop file-drop-trigger" data-target="doc-address">Click to upload</div>
+            <input type="file" id="doc-address" class="doc-upload-input hidden" data-doc-type="Address Proof">
+          </div>
+
+        </div>
+
+        <h3 class="fs-95 my-28-14">Uploaded Files</h3>
+        <table id="uploaded-docs-table">
+          <thead>
+            <tr><th>Document</th><th>File Name</th><th>Size</th><th>Status</th></tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Aadhaar Card</td>
+              <td>aadhaar_scan.pdf</td>
+              <td>412 KB</td>
+              <td><span class="badge badge-resolved">Uploaded</span></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+
+  </div>
+</main>
+
+<footer class="footer">
+  <div class="container">
+    <div class="footer-bottom">
+      &copy; <span id="current-year"></span> GovBridge. All rights reserved. A Digital India Initiative.
+    </div>
+  </div>
+</footer>
+
+<script src="js/main.js"></script>
+<script src="js/validation.js"></script>
+<script src="js/services.js"></script>
+</body>
+</html>

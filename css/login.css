@@ -1,0 +1,54 @@
+/* GovBridge — Login & Register page tweaks */
+
+.auth-bg {
+  background: radial-gradient(circle at 20% 20%, rgba(191,200,214,0.18), transparent 45%),
+              radial-gradient(circle at 80% 80%, rgba(199,215,192,0.16), transparent 45%);
+}
+
+.auth-badge {
+  width: 52px;
+  height: 52px;
+  border-radius: 50%;
+  border: 2px solid var(--accent-primary-dark);
+  margin: 0 auto 14px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+}
+
+.auth-badge::before {
+  content: "";
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  border: 2px solid var(--accent-secondary-dark);
+}
+
+.password-wrap { position: relative; }
+
+.password-toggle {
+  position: absolute;
+  right: 12px;
+  top: 38px;
+  background: none;
+  border: none;
+  font-size: 0.78rem;
+  color: var(--accent-primary-dark);
+  font-weight: 600;
+}
+
+.strength-meter {
+  height: 4px;
+  border-radius: 4px;
+  background: var(--border);
+  margin-top: 8px;
+  overflow: hidden;
+}
+
+.strength-fill {
+  height: 100%;
+  width: 0%;
+  background: var(--status-pending);
+  transition: width 0.3s ease, background 0.3s ease;
+}

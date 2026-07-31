@@ -1,0 +1,52 @@
+/* GovBridge — Dashboard page tweaks */
+
+.dash-layout {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 24px;
+  align-items: start;
+}
+
+.dash-main { display: flex; flex-direction: column; gap: 24px; }
+.dash-side { display: flex; flex-direction: column; gap: 24px; }
+
+.stat-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
+
+.stat-icon {
+  width: 40px;
+  height: 40px;
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 14px;
+  font-size: 1.1rem;
+}
+
+.stat-icon.total { background: var(--accent-primary); }
+.stat-icon.pending { background: rgba(199,154,74,0.25); }
+.stat-icon.resolved { background: var(--accent-optional); }
+
+.panel-title {
+  font-size: 1.05rem;
+  margin-bottom: 16px;
+}
+
+.doc-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 11px 0;
+  border-bottom: 1px solid var(--border);
+  font-size: 0.88rem;
+}
+.doc-row:last-child { border-bottom: none; }
+
+@media (max-width: 992px) {
+  .dash-layout { grid-template-columns: 1fr; }
+  .stat-grid { grid-template-columns: 1fr 1fr; }
+}
+
+@media (max-width: 520px) {
+  .stat-grid { grid-template-columns: 1fr; }
+}

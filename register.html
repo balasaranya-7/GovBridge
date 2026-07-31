@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Register | GovBridge</title>
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/login.css">
+<link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+
+<div class="gov-ribbon"></div>
+
+<header class="navbar">
+  <div class="nav-inner">
+    <a href="index.html" class="brand">
+      <span class="brand-mark"></span>
+      <span>
+        <span class="brand-text">Gov<span>Bridge</span></span>
+        <span class="brand-tagline">Connecting Citizens with Government Services</span>
+      </span>
+    </a>
+    <button class="nav-toggle" aria-label="Toggle navigation">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="dashboard.html">Dashboard</a>
+      <a href="grievance.html">Grievance</a>
+      <a href="services.html">Services</a>
+      <a href="tracking.html">Complaint Tracking</a>
+      <a href="profile.html">Profile</a>
+      <a href="login.html">Logout</a>
+    </nav>
+  </div>
+</header>
+
+<main class="auth-wrap auth-bg">
+  <div class="auth-card max-w-520">
+    <div class="auth-head">
+      <div class="auth-badge"></div>
+      <h1>Create your GovBridge account</h1>
+      <p>Register once to access every citizen service on this portal.</p>
+    </div>
+
+    <form id="register-form" novalidate>
+      <div class="form-group">
+        <label for="reg-fullname">Full Name</label>
+        <input type="text" id="reg-fullname" placeholder="As per Aadhaar card">
+        <span class="field-error" id="reg-fullname-error"></span>
+      </div>
+
+      <div class="form-row-split">
+        <div class="form-group">
+          <label for="reg-email">Email Address</label>
+          <input type="email" id="reg-email" placeholder="you@example.com">
+          <span class="field-error" id="reg-email-error"></span>
+        </div>
+        <div class="form-group">
+          <label for="reg-mobile">Mobile Number</label>
+          <input type="tel" id="reg-mobile" placeholder="10-digit mobile number" maxlength="10">
+          <span class="field-error" id="reg-mobile-error"></span>
+        </div>
+      </div>
+
+      <div class="form-group">
+        <label for="reg-aadhaar">Aadhaar Number (Dummy)</label>
+        <input type="text" id="reg-aadhaar" placeholder="XXXX XXXX XXXX" maxlength="14">
+        <span class="field-error" id="reg-aadhaar-error"></span>
+      </div>
+
+      <div class="form-group">
+        <label for="reg-address">Address</label>
+        <textarea id="reg-address" placeholder="House no, street, city, district, PIN code" class="textarea-address"></textarea>
+        <span class="field-error" id="reg-address-error"></span>
+      </div>
+
+      <div class="form-row-split">
+        <div class="form-group password-wrap">
+          <label for="reg-password">Password</label>
+          <input type="password" id="reg-password" placeholder="Minimum 8 characters">
+          <button type="button" class="password-toggle" data-target="reg-password">SHOW</button>
+          <div class="strength-meter"><div class="strength-fill" id="strength-fill"></div></div>
+          <span class="field-error" id="reg-password-error"></span>
+        </div>
+        <div class="form-group password-wrap">
+          <label for="reg-confirm-password">Confirm Password</label>
+          <input type="password" id="reg-confirm-password" placeholder="Re-enter password">
+          <button type="button" class="password-toggle" data-target="reg-confirm-password">SHOW</button>
+          <span class="field-error" id="reg-confirm-password-error"></span>
+        </div>
+      </div>
+
+      <button type="submit" class="btn btn-primary btn-block mt-8">Register</button>
+    </form>
+
+    <div class="auth-foot">
+      Already have an account? <a href="login.html">Login here</a>
+    </div>
+  </div>
+</main>
+
+<footer class="footer">
+  <div class="container">
+    <div class="footer-bottom">
+      &copy; <span id="current-year"></span> GovBridge. All rights reserved. A Digital India Initiative.
+    </div>
+  </div>
+</footer>
+
+<script src="js/main.js"></script>
+<script src="js/validation.js"></script>
+<script src="js/login.js"></script>
+</body>
+</html>

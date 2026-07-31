@@ -1,0 +1,50 @@
+/* =========================================================
+   GovBridge — Responsive Rules
+   ========================================================= */
+
+@media (max-width: 992px) {
+  .hero-grid { grid-template-columns: 1fr; }
+  .hero h1 { font-size: 2.15rem; }
+  .grid-3 { grid-template-columns: repeat(2, 1fr); }
+  .grid-4 { grid-template-columns: repeat(2, 1fr); }
+  .footer-grid { grid-template-columns: 1fr 1fr; }
+}
+
+@media (max-width: 768px) {
+  .nav-toggle { display: flex; }
+
+  .nav-links {
+    position: absolute;
+    top: 100%;
+    left: 0;
+    right: 0;
+    background: var(--surface);
+    flex-direction: column;
+    align-items: stretch;
+    padding: 10px 20px 18px;
+    border-bottom: 1px solid var(--border);
+    display: none;
+    gap: 2px;
+  }
+
+  .nav-links.open { display: flex; }
+  .nav-links a { padding: 12px 14px; }
+
+  .grid-3, .grid-2 { grid-template-columns: 1fr; }
+  .form-row-split { grid-template-columns: 1fr; }
+
+  .hero { padding: 48px 0 40px; }
+  .hero h1 { font-size: 1.8rem; }
+  .section { padding: 44px 0; }
+
+  .welcome-card { flex-direction: column; align-items: flex-start; }
+
+  table { display: block; overflow-x: auto; white-space: nowrap; }
+}
+
+@media (max-width: 520px) {
+  .grid-4 { grid-template-columns: 1fr; }
+  .auth-card { padding: 26px; }
+  .toast-container { left: 16px; right: 16px; }
+  .toast { max-width: none; }
+}

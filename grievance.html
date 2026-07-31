@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Grievance Management | GovBridge</title>
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/grievance.css">
+<link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+
+<div class="gov-ribbon"></div>
+
+<header class="navbar">
+  <div class="nav-inner">
+    <a href="index.html" class="brand">
+      <span class="brand-mark"></span>
+      <span>
+        <span class="brand-text">Gov<span>Bridge</span></span>
+        <span class="brand-tagline">Connecting Citizens with Government Services</span>
+      </span>
+    </a>
+    <button class="nav-toggle" aria-label="Toggle navigation">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="dashboard.html">Dashboard</a>
+      <a href="grievance.html">Grievance</a>
+      <a href="services.html">Services</a>
+      <a href="tracking.html">Complaint Tracking</a>
+      <a href="profile.html">Profile</a>
+      <a href="login.html" id="logout-link">Logout</a>
+    </nav>
+  </div>
+</header>
+
+<main class="section">
+  <div class="container">
+    <div class="section-head">
+      <span class="eyebrow">Grievance Management</span>
+      <h2>Submit a Complaint</h2>
+      <p>File a complaint against any public service. You'll receive a Complaint ID to track its progress.</p>
+    </div>
+
+    <div class="grievance-layout">
+
+      <div class="card card-pad">
+        <form id="complaint-form" novalidate>
+
+          <div class="form-group">
+            <label for="complaint-category">Complaint Category</label>
+            <select id="complaint-category">
+              <option value="">Select a category</option>
+              <option>Water Supply</option>
+              <option>Electricity</option>
+              <option>Road Maintenance</option>
+              <option>Sanitation</option>
+              <option>Public Transport</option>
+              <option>Healthcare</option>
+              <option>Other</option>
+            </select>
+            <span class="field-error" id="complaint-category-error"></span>
+          </div>
+
+          <div class="form-group">
+            <label for="complaint-description">Complaint Description</label>
+            <textarea id="complaint-description" placeholder="Describe the issue in detail, including location and duration."></textarea>
+            <span class="field-error" id="complaint-description-error"></span>
+          </div>
+
+          <div class="form-group">
+            <label>Priority Selection</label>
+            <div class="priority-options">
+              <label class="priority-chip">
+                <input type="radio" name="priority" value="Low">Low
+              </label>
+              <label class="priority-chip">
+                <input type="radio" name="priority" value="Medium">Medium
+              </label>
+              <label class="priority-chip">
+                <input type="radio" name="priority" value="High">High
+              </label>
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label for="complaint-file">Document / Image Upload</label>
+            <div class="file-drop file-drop-trigger" data-target="complaint-file">
+              Click to upload supporting photos or documents (JPG, PNG, PDF)
+            </div>
+            <input type="file" id="complaint-file" multiple class="hidden">
+            <div class="file-preview-list" id="complaint-file-list"></div>
+          </div>
+
+          <button type="submit" class="btn btn-primary btn-block mt-8">Submit Complaint</button>
+        </form>
+      </div>
+
+      <div>
+        <div class="card confirmation-box hidden" id="confirmation-box">
+          <h3 class="fs-105 mb-14">Complaint Submitted Successfully</h3>
+          <div class="confirmation-row"><span>Complaint ID</span><strong id="conf-id">—</strong></div>
+          <div class="confirmation-row"><span>Complaint Date</span><span id="conf-date">—</span></div>
+          <div class="confirmation-row"><span>Status</span><span id="conf-status">—</span></div>
+          <p class="fs-84 text-muted mt-14">
+            Save this Complaint ID to track its progress on the
+            <a href="tracking.html" class="link-accent">Complaint Tracking</a> page.
+          </p>
+        </div>
+
+        <div class="card card-pad mt-24">
+          <h3 class="fs-100 mb-14">Tips for a Faster Resolution</h3>
+          <ul class="fs-88 text-muted list-gap10">
+            <li>• Mention the exact location, ward, or landmark.</li>
+            <li>• Attach clear photographs where relevant.</li>
+            <li>• Select priority honestly — this affects routing.</li>
+            <li>• Keep your Complaint ID safe for future reference.</li>
+          </ul>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</main>
+
+<footer class="footer">
+  <div class="container">
+    <div class="footer-bottom">
+      &copy; <span id="current-year"></span> GovBridge. All rights reserved. A Digital India Initiative.
+    </div>
+  </div>
+</footer>
+
+<script src="js/main.js"></script>
+<script src="js/validation.js"></script>
+<script src="js/grievance.js"></script>
+</body>
+</html>

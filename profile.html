@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Profile | GovBridge</title>
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/dashboard.css">
+<link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+
+<div class="gov-ribbon"></div>
+
+<header class="navbar">
+  <div class="nav-inner">
+    <a href="index.html" class="brand">
+      <span class="brand-mark"></span>
+      <span>
+        <span class="brand-text">Gov<span>Bridge</span></span>
+        <span class="brand-tagline">Connecting Citizens with Government Services</span>
+      </span>
+    </a>
+    <button class="nav-toggle" aria-label="Toggle navigation">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="dashboard.html">Dashboard</a>
+      <a href="grievance.html">Grievance</a>
+      <a href="services.html">Services</a>
+      <a href="tracking.html">Complaint Tracking</a>
+      <a href="profile.html">Profile</a>
+      <a href="login.html" id="logout-link">Logout</a>
+    </nav>
+  </div>
+</header>
+
+<main class="section">
+  <div class="container dash-layout">
+
+    <div class="dash-main">
+      <div class="card card-pad">
+        <div class="flex-row-gap">
+          <div class="officer-avatar avatar-lg" data-user-field="initials">C</div>
+          <div>
+            <h2 class="fs-130" data-user-field="fullName">Citizen</h2>
+            <p class="text-muted fs-90">Citizen ID: <span data-user-field="citizenId">Not assigned</span></p>
+          </div>
+        </div>
+
+        <div class="mt-24">
+          <div class="doc-row"><span>Email</span><span data-user-field="email">Not provided</span></div>
+          <div class="doc-row"><span>Mobile Number</span><span data-user-field="mobile">Not provided</span></div>
+          <div class="doc-row"><span>Aadhaar Number</span><span data-user-field="aadhaar">Not provided</span></div>
+          <div class="doc-row"><span>Address</span><span data-user-field="address">Not provided</span></div>
+        </div>
+
+        <button class="btn btn-primary mt-24">Edit Profile</button>
+      </div>
+
+      <div class="card card-pad">
+        <h3 class="panel-title">My Complaint History</h3>
+        <table>
+          <thead><tr><th>Complaint ID</th><th>Category</th><th>Status</th></tr></thead>
+          <tbody>
+            <tr><td>GB-2026-10234</td><td>Water Supply</td><td><span class="badge badge-resolved">Resolved</span></td></tr>
+            <tr><td>GB-2026-10567</td><td>Road Maintenance</td><td><span class="badge badge-progress">In Progress</span></td></tr>
+            <tr><td>GB-2026-11029</td><td>Sanitation</td><td><span class="badge badge-pending">Pending</span></td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+
+    <div class="dash-side">
+      <div class="card card-pad">
+        <h3 class="panel-title">My Documents</h3>
+        <div class="doc-row"><span>Aadhaar Card</span><span class="badge badge-resolved">Verified</span></div>
+        <div class="doc-row"><span>Income Certificate</span><span class="badge badge-resolved">Verified</span></div>
+        <div class="doc-row"><span>Address Proof</span><span class="badge badge-pending">Pending</span></div>
+      </div>
+
+      <div class="card card-pad">
+        <h3 class="panel-title">Account Settings</h3>
+        <button class="btn btn-outline btn-block mt-8">Change Password</button>
+        <button class="btn btn-outline btn-block mt-8">Notification Preferences</button>
+      </div>
+    </div>
+
+  </div>
+</main>
+
+<footer class="footer">
+  <div class="container">
+    <div class="footer-bottom">
+      &copy; <span id="current-year"></span> GovBridge. All rights reserved. A Digital India Initiative.
+    </div>
+  </div>
+</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>
